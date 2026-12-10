@@ -393,7 +393,7 @@ else ifneq ($(filter $(UM_5_15_FAMILY),$(TARGET_BOARD_PLATFORM)),)
     QCOM_HARDWARE_VARIANT := sm8550
 else ifneq ($(filter $(UM_6_1_FAMILY),$(TARGET_BOARD_PLATFORM)),)
     ifneq ($(filter blair,$(TARGET_BOARD_PLATFORM)),)
-        QCOM_HARDWARE_VARIANT := sm6375-6.1
+        QCOM_HARDWARE_VARIANT := sm6375-7.3
     else
         QCOM_HARDWARE_VARIANT := sm8650
     endif
